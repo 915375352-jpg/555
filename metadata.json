@@ -1,0 +1,7 @@
+{
+  "name": "智能错题本 (Smart Wrong Problem Book)",
+  "description": "上传错题图片，AI自动识别并生成相似题型，支持本地保存和练习。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
